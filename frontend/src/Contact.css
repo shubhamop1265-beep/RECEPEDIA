@@ -1,0 +1,152 @@
+/* --- Global Variables for consistency --- */
+:root {
+    --recipedia-red: #D32F2F; 
+    --recipedia-orange: #FF7043; 
+    --text-dark: #333333;
+    --text-light: #666666;
+    --bg-light: #F7F7F7;
+    --font-family: 'Inter', sans-serif;
+}
+
+/* --- Contact Page Layout --- */
+.contact-page-container {
+    font-family: var(--font-family);
+    background-color: var(--bg-light);
+    padding: 80px 0;
+    min-height: 60vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.section-header {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: var(--text-dark);
+}
+
+.section-header span {
+    color: var(--recipedia-red);
+}
+
+/* --- Contact Grid Layout --- */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 50px;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Contact Info Column (Red Side) --- */
+.contact-info-column {
+    padding: 30px;
+    background-color: var(--recipedia-red);
+    color: #fff;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.contact-info-column h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+.contact-item .icon {
+    margin-right: 15px;
+    color: var(--recipedia-orange);
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+/* --- Contact Form Column (White Side) --- */
+.contact-form-column h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--recipedia-orange);
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--text-dark);
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+    font-family: var(--font-family);
+    font-size: 16px;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    border-color: var(--recipedia-orange);
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(255, 112, 67, 0.2);
+}
+
+.btn-send {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--recipedia-orange);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    box-shadow: 0 6px 15px rgba(255, 112, 67, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.btn-send:hover {
+    background-color: var(--recipedia-red);
+}
+
+/* --- Contact Grid Responsive --- */
+@media (max-width: 900px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+    .contact-info-column {
+        padding: 30px;
+    }
+    .contact-form-column h2 {
+        margin-top: 10px;
+    }
+}
+
